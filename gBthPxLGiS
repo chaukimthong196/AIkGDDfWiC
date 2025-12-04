@@ -1,0 +1,9 @@
+```python
+import random
+
+participants = ["Alice", "Bob", "Charlie", "David"]
+
+winner = random.choice(participants)
+
+print("The winner is: " + winner)
+```
